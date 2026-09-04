@@ -15,18 +15,18 @@ interactive installations and creative technology.
 - Kotlin Multiplatform
 - Jetpack / Coroutines
 - Java / C#
+- Software Architecture
 - CI/CD · Gradle · GitHub Actions · Jenkins
 - REST APIs / Backend integration
-- UX / UI
-- Figma
 - Testing & Code Quality
+- UX / UI
 
 ### Where technology gets interesting
 
 I'm particularly interested in projects where software meets the physical world:
 
 🎧 Audio & Music Technology  
-🎛️ Hardware / Software Interfaces  
+🎛️ Hardware / Software Interfaces
 🎪 Event & Media Technology  
 🎨 Creative Technology  
 📱 Mobile Products  
