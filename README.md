@@ -14,12 +14,13 @@ interactive installations and creative technology.
 - Kotlin / Android
 - Kotlin Multiplatform
 - Jetpack / Coroutines
-- Java / C#
+- Kotlin / PHP / JS
 - Software Architecture
 - CI/CD · Gradle · GitHub Actions · Jenkins
 - REST APIs / Backend integration
 - Testing & Code Quality
 - UX / UI
+- AI
 
 ### Where technology gets interesting
 
